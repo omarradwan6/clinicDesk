@@ -1,0 +1,1 @@
+AI-assisted booking from patient messages, with receptionist approval
